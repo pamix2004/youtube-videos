@@ -1,0 +1,18 @@
+{
+  "FOOTBALL": {
+    "description": "It is the most popular sport",
+    "origin": "UK"
+  },
+  "BASKETBALL": {
+    "description": "Micheal Jordan is a GOAT",
+    "origin": "US"
+  },
+  "MARATHON": {
+    "description": "You run lots of kilometers",
+    "origin": "Greece"
+  },
+  "MMA": {
+    "description": "Connor McGreggor",
+    "origin": "US"
+  }
+}
